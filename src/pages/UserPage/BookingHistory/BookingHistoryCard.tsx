@@ -42,14 +42,7 @@ const BookingHistoryCard: React.FC<BookingCardProps> = ({ userBooking }) => {
               <span>{room.time}</span>
             </div>
             <div style={{ display: "flex", alignItems: "center" }}>
-              <strong>
-                {" "}
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eius
-                nostrum dolores officiis est ipsam officia eos quaerat hic
-                facere. Quos iste recusandae et iusto dicta nemo, in nobis
-                voluptate nisi!:
-              </strong>{" "}
-              {room.duration} hours
+              <strong>Duration:</strong> {room.duration} hours
             </div>
           </div>
         ))}

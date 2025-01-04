@@ -24,6 +24,7 @@ import BookingHistoryData from "../pages/UserPage/BookingHistory/BookingHistoryD
 import ConfirmBooking from "../pages/LandingPage/RoomDetails/ConfirmBooking";
 import BlogPage from "../pages/LandingPage/Blogs/BlogPage";
 import TodoData from "../pages/AdminPage/todo/TodoData";
+import Payment from "../pages/LandingPage/RoomDetails/Payment";
 
 const router = createBrowserRouter([
   {
@@ -66,13 +67,14 @@ const router = createBrowserRouter([
     path: "/user/dashboard",
     element: <UserDashboard />,
   },
-  /*  {
-    path: "booking/:roomId",
-    element: <RoomBookingPage />,
-  }, */
+
   {
     path: "booking/:roomId",
     element: <ConfirmBooking />,
+  },
+  {
+    path: "payment",
+    element: <Payment />,
   },
 
   /* Admin */
@@ -146,11 +148,6 @@ const router = createBrowserRouter([
         path: "userstatus",
         element: <TodoData />,
       },
-
-      /* {
-        path: "history",
-        element: <OrderHistory />,
-      }, */
     ],
   },
 ]);

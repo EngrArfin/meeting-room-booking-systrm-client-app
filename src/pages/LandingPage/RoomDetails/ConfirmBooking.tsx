@@ -133,7 +133,7 @@ const ConfirmBooking: React.FC = () => {
               </Form.Item>
               <Space>
                 <Button type="primary" htmlType="submit" loading={loading}>
-                  Confirm Booking
+                  Process To Payment
                 </Button>
                 <Button onClick={() => navigate("/")} type="default">
                   Cancel
